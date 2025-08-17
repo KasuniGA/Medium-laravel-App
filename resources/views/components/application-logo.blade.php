@@ -1,0 +1,1 @@
+<img src="/logo.png" alt="" class="h-24 w-auto fill-current text-gray-800" />
